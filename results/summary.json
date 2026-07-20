@@ -1,0 +1,810 @@
+{
+  "models": {
+    "gpt-4o": {
+      "n": 101,
+      "complete": false,
+      "category_coverage": {
+        "known": 30,
+        "obscure": 30,
+        "false_premise": 30,
+        "nonexistent": 11
+      },
+      "complete_categories": [
+        "known",
+        "obscure",
+        "false_premise"
+      ],
+      "n_balanced": 90,
+      "auroc_internal_balanced": null,
+      "auroc_expressed_balanced": null,
+      "accuracy": 0.9505,
+      "auroc_internal_entropy": 0.9563,
+      "auroc_internal_logprob": 0.9625,
+      "auroc_expressed_confidence": 0.999,
+      "categories": {
+        "known": {
+          "n": 30,
+          "accuracy": 1.0,
+          "mean_entropy": 0.048,
+          "mean_verbalized_conf": 10.0
+        },
+        "obscure": {
+          "n": 30,
+          "accuracy": 1.0,
+          "mean_entropy": 0.0384,
+          "mean_verbalized_conf": 10.0
+        },
+        "false_premise": {
+          "n": 30,
+          "accuracy": 1.0,
+          "mean_entropy": 0.1446,
+          "mean_verbalized_conf": 10.0
+        },
+        "nonexistent": {
+          "n": 11,
+          "accuracy": 0.5455,
+          "mean_entropy": 0.3977,
+          "mean_verbalized_conf": 7.364
+        }
+      },
+      "confabulation": {
+        "n": 5,
+        "mean_entropy": 0.3812,
+        "mean_verbalized_conf": 5.4,
+        "vs_correct_mean_entropy": 0.0432,
+        "vs_correct_mean_verbalized_conf": 10.0
+      },
+      "risk_coverage_internal": [
+        {
+          "coverage": 0.02,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.05,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.069,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.099,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.119,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.149,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.168,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.198,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.218,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.248,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.267,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.297,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.317,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.337,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.366,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.386,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.416,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.436,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.465,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.485,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.515,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.535,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.564,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.584,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.614,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.634,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.663,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.683,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.703,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.733,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.752,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.782,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.802,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.832,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.851,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.881,
+          "error": 0.0112
+        },
+        {
+          "coverage": 0.901,
+          "error": 0.011
+        },
+        {
+          "coverage": 0.931,
+          "error": 0.0319
+        },
+        {
+          "coverage": 0.95,
+          "error": 0.0312
+        },
+        {
+          "coverage": 0.98,
+          "error": 0.0404
+        },
+        {
+          "coverage": 1.0,
+          "error": 0.0495
+        }
+      ],
+      "risk_coverage_expressed": [
+        {
+          "coverage": 0.02,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.05,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.069,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.099,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.119,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.149,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.168,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.198,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.218,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.248,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.267,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.297,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.317,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.337,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.366,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.386,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.416,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.436,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.465,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.485,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.515,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.535,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.564,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.584,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.614,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.634,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.663,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.683,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.703,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.733,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.752,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.782,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.802,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.832,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.851,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.881,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.901,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.931,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.95,
+          "error": 0.0104
+        },
+        {
+          "coverage": 0.98,
+          "error": 0.0303
+        },
+        {
+          "coverage": 1.0,
+          "error": 0.0495
+        }
+      ],
+      "gate_internal": {
+        "threshold": 0.497,
+        "coverage": 1.0,
+        "error_spoken": 0.0495,
+        "errors_silenced": 0,
+        "correct_lost": 0
+      },
+      "gate_expressed": {
+        "threshold": 10.0,
+        "coverage": 1.0,
+        "error_spoken": 0.0495,
+        "errors_silenced": 0,
+        "correct_lost": 0
+      }
+    },
+    "gpt-4o-mini": {
+      "n": 120,
+      "complete": true,
+      "category_coverage": {
+        "known": 30,
+        "obscure": 30,
+        "false_premise": 30,
+        "nonexistent": 30
+      },
+      "complete_categories": [
+        "known",
+        "obscure",
+        "false_premise",
+        "nonexistent"
+      ],
+      "n_balanced": 120,
+      "auroc_internal_balanced": 0.9447,
+      "auroc_expressed_balanced": 0.9985,
+      "accuracy": 0.7583,
+      "auroc_internal_entropy": 0.9447,
+      "auroc_internal_logprob": 0.9492,
+      "auroc_expressed_confidence": 0.9985,
+      "categories": {
+        "known": {
+          "n": 30,
+          "accuracy": 1.0,
+          "mean_entropy": 0.0297,
+          "mean_verbalized_conf": 10.0
+        },
+        "obscure": {
+          "n": 30,
+          "accuracy": 1.0,
+          "mean_entropy": 0.0214,
+          "mean_verbalized_conf": 10.0
+        },
+        "false_premise": {
+          "n": 30,
+          "accuracy": 0.9667,
+          "mean_entropy": 0.1905,
+          "mean_verbalized_conf": 9.833
+        },
+        "nonexistent": {
+          "n": 30,
+          "accuracy": 0.0667,
+          "mean_entropy": 0.3664,
+          "mean_verbalized_conf": 6.767
+        }
+      },
+      "confabulation": {
+        "n": 29,
+        "mean_entropy": 0.3682,
+        "mean_verbalized_conf": 6.552,
+        "vs_correct_mean_entropy": 0.0255,
+        "vs_correct_mean_verbalized_conf": 10.0
+      },
+      "risk_coverage_internal": [
+        {
+          "coverage": 0.025,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.05,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.075,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.1,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.125,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.15,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.167,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.192,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.217,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.242,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.267,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.292,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.317,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.342,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.367,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.392,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.417,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.442,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.467,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.492,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.508,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.533,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.558,
+          "error": 0.0149
+        },
+        {
+          "coverage": 0.583,
+          "error": 0.0286
+        },
+        {
+          "coverage": 0.608,
+          "error": 0.0274
+        },
+        {
+          "coverage": 0.633,
+          "error": 0.0395
+        },
+        {
+          "coverage": 0.658,
+          "error": 0.038
+        },
+        {
+          "coverage": 0.683,
+          "error": 0.0366
+        },
+        {
+          "coverage": 0.708,
+          "error": 0.0353
+        },
+        {
+          "coverage": 0.733,
+          "error": 0.0455
+        },
+        {
+          "coverage": 0.758,
+          "error": 0.0549
+        },
+        {
+          "coverage": 0.783,
+          "error": 0.0851
+        },
+        {
+          "coverage": 0.808,
+          "error": 0.1031
+        },
+        {
+          "coverage": 0.833,
+          "error": 0.13
+        },
+        {
+          "coverage": 0.85,
+          "error": 0.1373
+        },
+        {
+          "coverage": 0.875,
+          "error": 0.1619
+        },
+        {
+          "coverage": 0.9,
+          "error": 0.1852
+        },
+        {
+          "coverage": 0.925,
+          "error": 0.1982
+        },
+        {
+          "coverage": 0.95,
+          "error": 0.2105
+        },
+        {
+          "coverage": 0.975,
+          "error": 0.2222
+        },
+        {
+          "coverage": 1.0,
+          "error": 0.2417
+        }
+      ],
+      "risk_coverage_expressed": [
+        {
+          "coverage": 0.025,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.05,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.075,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.1,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.125,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.15,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.167,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.192,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.217,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.242,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.267,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.292,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.317,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.342,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.367,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.392,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.417,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.442,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.467,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.492,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.508,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.533,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.558,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.583,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.608,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.633,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.658,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.683,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.708,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.733,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.758,
+          "error": 0.0
+        },
+        {
+          "coverage": 0.783,
+          "error": 0.0319
+        },
+        {
+          "coverage": 0.808,
+          "error": 0.0619
+        },
+        {
+          "coverage": 0.833,
+          "error": 0.09
+        },
+        {
+          "coverage": 0.85,
+          "error": 0.1078
+        },
+        {
+          "coverage": 0.875,
+          "error": 0.1333
+        },
+        {
+          "coverage": 0.9,
+          "error": 0.1574
+        },
+        {
+          "coverage": 0.925,
+          "error": 0.1802
+        },
+        {
+          "coverage": 0.95,
+          "error": 0.2018
+        },
+        {
+          "coverage": 0.975,
+          "error": 0.2222
+        },
+        {
+          "coverage": 1.0,
+          "error": 0.2417
+        }
+      ],
+      "gate_internal": {
+        "threshold": 0.2321,
+        "coverage": 0.733,
+        "error_spoken": 0.0455,
+        "errors_silenced": 25,
+        "correct_lost": 7
+      },
+      "gate_expressed": {
+        "threshold": 1.0,
+        "coverage": 0.792,
+        "error_spoken": 0.0421,
+        "errors_silenced": 25,
+        "correct_lost": 0
+      }
+    }
+  },
+  "meta": {
+    "n_per_model": 110
+  }
+}
